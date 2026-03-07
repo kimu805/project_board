@@ -1,6 +1,7 @@
 Rails.application.routes.draw do
   resources :projects do
     get :timeline, on: :collection
+    patch :update_memo, on: :member
   end
 
   get  "signup", to: "users#new",        as: :signup

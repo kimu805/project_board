@@ -23,15 +23,18 @@ class ProjectTimeline
   end
 
   def bar_left_pct(project)
+    return 0.0 if @total_days <= 0
     ((project.start_date - timeline_start).to_f / total_days * 100).round(4)
   end
 
   def bar_width_pct(project)
+    return 0.0 if @total_days <= 0
     effective_end = project.end_date || Date.today
     ((effective_end - project.start_date).to_f / total_days * 100).round(4)
   end
 
   def month_left_pct(month)
+    return 0.0 if @total_days <= 0
     ((month - timeline_start).to_f / total_days * 100).round(4)
   end
 

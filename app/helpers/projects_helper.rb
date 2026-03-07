@@ -1,4 +1,6 @@
 module ProjectsHelper
+  MARKDOWN_ALLOWED_TAGS = %w[p br strong em del ul ol li code pre blockquote table thead tbody tr th td h1 h2 h3 h4 h5 h6 a].freeze
+  MARKDOWN_ALLOWED_ATTRIBUTES = { "a" => %w[href title] }.freeze
   def work_style_options
     Project.work_styles.keys.map { |key| [ I18n.t("enums.project.work_style.#{key}"), key ] }
   end
@@ -82,13 +84,13 @@ module ProjectsHelper
   def render_markdown(text)
     return "" if text.blank?
 
-    renderer = Redcarpet::Render::HTML.new(filter_html: true)
+    renderer = Redcarpet::Render::HTML.new(filter_html: true, hard_wrap: true)
     markdown = Redcarpet::Markdown.new(renderer,
       autolink: true,
       tables: true,
       fenced_code_blocks: true,
       strikethrough: true
     )
-    markdown.render(text).html_safe
+    sanitize(markdown.render(text), tags: MARKDOWN_ALLOWED_TAGS, attributes: MARKDOWN_ALLOWED_ATTRIBUTES)
   end
 end

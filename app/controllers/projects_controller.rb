@@ -1,6 +1,6 @@
 class ProjectsController < ApplicationController
   before_action :require_login
-  before_action :set_project, only: %i[ show edit update destroy ]
+  before_action :set_project, only: %i[ show edit update destroy update_memo ]
 
   # GET /projects/timeline
   def timeline
@@ -56,6 +56,15 @@ class ProjectsController < ApplicationController
         format.html { render :edit, status: :unprocessable_entity }
         format.json { render json: @project.errors, status: :unprocessable_entity }
       end
+    end
+  end
+
+  # PATCH /projects/1/update_memo
+  def update_memo
+    if @project.update(memo: params.expect(project: [:memo])[:memo])
+      redirect_to @project, notice: "メモを保存しました"
+    else
+      redirect_to @project, alert: "メモの保存に失敗しました"
     end
   end
 
