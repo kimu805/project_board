@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "PB Project Board" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e7]: PB
+        - generic [ref=e8]: Project Board
+      - navigation [ref=e9]:
+        - link "ログイン" [ref=e10] [cursor=pointer]:
+          - /url: /login
+        - link "新規登録" [ref=e11] [cursor=pointer]:
+          - /url: /signup
+  - main [ref=e12]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: Sign Up
+        - heading "アカウント登録" [level=1] [ref=e17]
+        - paragraph [ref=e18]: SES案件管理をはじめましょう
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: 名前
+          - textbox "名前" [ref=e23]:
+            - /placeholder: 山田 太郎
+        - generic [ref=e24]:
+          - generic [ref=e25]: メールアドレス
+          - textbox "メールアドレス" [ref=e26]:
+            - /placeholder: you@example.com
+        - generic [ref=e27]:
+          - generic [ref=e28]: パスワード
+          - textbox "パスワード" [ref=e29]:
+            - /placeholder: 6文字以上
+        - generic [ref=e30]:
+          - generic [ref=e31]: パスワード確認
+          - textbox "パスワード確認" [ref=e32]:
+            - /placeholder: パスワードを再入力
+        - button "アカウントを作成する" [ref=e34] [cursor=pointer]
+      - paragraph [ref=e35]:
+        - text: すでにアカウントをお持ちの方は
+        - link "ログイン" [ref=e36] [cursor=pointer]:
+          - /url: /login
+  - contentinfo [ref=e37]:
+    - paragraph [ref=e39]: Project Board — SES案件管理
