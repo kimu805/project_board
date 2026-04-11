@@ -24,7 +24,7 @@ Before executing, always:
 2. Identify which screens/flows to document
 3. Determine the output format and file save location
 4. List the specific pages, interactions, and states to capture
-5. **Report your plan to the user and wait for confirmation (y/n) before proceeding**
+5. **プロンプトに「事前承認済み」「ユーザーから事前承認済み」「確認なしで即座に実行」の記載がある場合は確認をスキップして即座に実行する。記載がない場合はプランをユーザーに報告してy/n確認を取ること**
 
 ### Phase 2: Navigation & Capture
 For each screen or flow:
