@@ -28,7 +28,7 @@ bin/rails server -d
 
 プロンプトには以下を明示してください：
 - 読み込むファイル: `config/routes.rb`、`app/controllers/projects_controller.rb`、`app/controllers/sessions_controller.rb`、`app/controllers/users_controller.rb`、`app/models/project.rb`、`app/views/projects/` 以下全ビュー、`docs/design.md`
-- 出力はMarkdown形式でそのまま返すこと（ファイル保存不要）
+- 出力はMarkdown形式で `docs/manual/catalog.md` に保存すること
 - 確認なしで即座に実行すること
 
 ## Step2 ユーザーマニュアルの作成
@@ -36,7 +36,7 @@ bin/rails server -d
 **manualエージェント**を起動してください。
 
 プロンプトには以下を明示してください：
-- Step1で得たカタログの**全文**をそのまま貼り付ける
+- カタログファイル: `docs/manual/catalog.md`（Step1で生成済み。必ずこのファイルを読み込んでからマニュアルを作成すること）
 - 保存先: `docs/manual/manual.md`（`docs/manual/` ディレクトリに保存）
 - 画像プレースホルダーの形式: `![画面名](images/画面名.png)`（後でキャプチャに差し替える）
 - 確認なしで即座に実行すること

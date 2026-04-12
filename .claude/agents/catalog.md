@@ -1,7 +1,7 @@
 ---
 name: catalog
 description: ユーザーが行える操作を一覧化するサブエージェント
-model: opus
+model: haiku
 color: cyan
 ---
 

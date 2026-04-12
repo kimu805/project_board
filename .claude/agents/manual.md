@@ -1,7 +1,7 @@
 ---
 name: manual
 description: catalogエージェントの出力をもとに、ユーザーマニュアルを作成するエージェント
-model: opus
+model: sonnet
 color: cyan
 ---
 
